@@ -964,6 +964,16 @@ msgstr "कुल मूल्य दिखाएं"
 msgid "Show the total price of the selected items below the products list."
 msgstr "चयनित आइटम का कुल मूल्य उत्पाद सूची के नीचे दिखाएं।"
 
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4066
+msgid "Show bundle progress"
+msgstr "बंडल प्रगति दिखाएं"
+
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4077
+msgid "Show the bundle quantity progress indicator when minimum or maximum total items quantity is set."
+msgstr "जब न्यूनतम या अधिकतम कुल आइटम मात्रा निर्धारित हो, तो बंडल मात्रा प्रगति संकेतक दिखाएं।"
+
 #: assets/js/admin/admin/index.js:4065
 msgid "Show saved money"
 msgstr "बचाई गई राशि दिखाएं"

@@ -5,7 +5,7 @@ Tags: woocommerce product bundle, woocommerce bundle, product bundle woocommerce
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 5.6
-Stable tag: 6.22.5
+Stable tag: 6.23.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -216,11 +216,15 @@ Revolutionize your online store with the ultimate <strong>[WooCommerce Mix and M
 
 == Changelog ==
 
+= 6.23.0 =
+* New: Added a Bundle Progress Indicator, displayed when minimum and/or maximum items quantities are set.
+* Improved: Ensured compatibility with WooCommerce 11.3.1
+Have questions, suggestions, or feedback? We'd love to hear from you.❤️ If you enjoy the plugin, please consider leaving a ★★★★★ review.🙏
+
 = 6.22.5 =
 * Fix: Cascade bundled child item removal to parent bundle and sibling items and validate bundle integrity in cart (Credit: kta1kri).
 * Fix: Hide bundle items message in the WooCommerce Cart block.
 * Removed: Removed the `asnp_wepb_apply_total_discount_on_bundle_in_cart` filter hook.
-Have questions, suggestions, or feedback? We'd love to hear from you.❤️ If you enjoy the plugin, please consider leaving a ★★★★★ review.🙏
 
 = 6.22.4 =
 * Fix: Ensured proper float casting for regular and parent product prices.

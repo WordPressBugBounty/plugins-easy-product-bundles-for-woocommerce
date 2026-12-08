@@ -964,6 +964,16 @@ msgstr "Vis totalpris"
 msgid "Show the total price of the selected items below the products list."
 msgstr "Vis den samlede pris for de valgte varer under produktlisten."
 
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4066
+msgid "Show bundle progress"
+msgstr "Vis fremgang for bundt"
+
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4077
+msgid "Show the bundle quantity progress indicator when minimum or maximum total items quantity is set."
+msgstr "Vis fremgangsindikatoren for bundtets antal, når minimum eller maksimum samlet antal elementer er angivet."
+
 #: assets/js/admin/admin/index.js:4065
 msgid "Show saved money"
 msgstr "Vis besparelse"

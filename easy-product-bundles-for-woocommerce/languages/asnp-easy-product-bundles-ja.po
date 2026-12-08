@@ -964,6 +964,16 @@ msgstr "合計価格を表示"
 msgid "Show the total price of the selected items below the products list."
 msgstr "製品リストの下に選択したアイテムの合計価格を表示。"
 
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4066
+msgid "Show bundle progress"
+msgstr "バンドルの進捗を表示"
+
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4077
+msgid "Show the bundle quantity progress indicator when minimum or maximum total items quantity is set."
+msgstr "合計アイテム数量の最小値または最大値が設定されている場合、バンドル数量の進捗インジケーターを表示します。"
+
 #: assets/js/admin/admin/index.js:4065
 msgid "Show saved money"
 msgstr "節約した金額を表示"

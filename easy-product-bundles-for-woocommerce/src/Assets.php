@@ -80,6 +80,7 @@ class Assets {
 				'show_description_inside_item' => $settings->get_setting( 'show_description_inside_item', 'false' ),
 				'show_products_list' => is_pro_active() ? $settings->get_setting( 'show_products_list', 'true' ) : 'true',
 				'show_total_price' => is_pro_active() ? $settings->get_setting( 'show_total_price', 'true' ) : 'true',
+				'show_bundle_progress' => is_pro_active() ? $settings->get_setting( 'show_bundle_progress', 'true' ) : 'false',
 				'show_saved_price' => $settings->get_setting( 'show_saved_price', 'true' ),
 				'show_discount_badge' => $settings->get_setting( 'show_discount_badge', 'true' ),
 				'styles' => $settings->get_setting( 'styles', [] ),

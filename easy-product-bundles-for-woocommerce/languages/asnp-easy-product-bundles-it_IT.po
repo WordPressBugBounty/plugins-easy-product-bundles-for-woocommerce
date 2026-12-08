@@ -964,6 +964,16 @@ msgstr "Mostra prezzo totale"
 msgid "Show the total price of the selected items below the products list."
 msgstr "Mostra il prezzo totale degli elementi selezionati sotto l'elenco dei prodotti."
 
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4066
+msgid "Show bundle progress"
+msgstr "Mostra avanzamento bundle"
+
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4077
+msgid "Show the bundle quantity progress indicator when minimum or maximum total items quantity is set."
+msgstr "Mostra l'indicatore di avanzamento della quantità del bundle quando è impostata una quantità totale minima o massima di elementi."
+
 #: assets/js/admin/admin/index.js:4065
 msgid "Show saved money"
 msgstr "Mostra denaro salvato"

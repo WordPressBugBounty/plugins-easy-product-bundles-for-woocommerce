@@ -964,6 +964,16 @@ msgstr "Покажи общата цена"
 msgid "Show the total price of the selected items below the products list."
 msgstr "Покажи общата цена на избраните артикули под списъка с продукти."
 
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4066
+msgid "Show bundle progress"
+msgstr "Покажи напредъка на пакета"
+
+#: assets/js/admin/admin/index.js:1
+#: assets/js/admin/admin/index.js:4077
+msgid "Show the bundle quantity progress indicator when minimum or maximum total items quantity is set."
+msgstr "Показване на индикатора за напредък на количеството на пакета, когато е зададено минимално или максимално общо количество елементи."
+
 #: assets/js/admin/admin/index.js:4065
 msgid "Show saved money"
 msgstr "Показване на спестени пари"
